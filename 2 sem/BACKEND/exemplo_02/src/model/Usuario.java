@@ -5,8 +5,7 @@ public class Usuario extends Pessoa implements Imprimivel, Seguranca {
     String senha;
 
 
-    public Usuario(String nc, int i, String nu, String s) {
-        super(nc, i);
+    public Usuario(String nu, String s) {
         this.setNomeusuario(nu);
         this.setSenha(s);
     }
@@ -29,7 +28,7 @@ public class Usuario extends Pessoa implements Imprimivel, Seguranca {
 
     @Override
     public boolean validar() {
-        if (this.getSenha().length() > 8){
+        if (this.senha.length() >= 8){
             return  true;
         }
         return false;
@@ -37,16 +36,14 @@ public class Usuario extends Pessoa implements Imprimivel, Seguranca {
 
     @Override
     public String formatoString() {
-        return nlin+"Nome Completo: "+super.getNomecompleto()+nlin+
-                "Idade: "+super.getIdade()+nlin+
+        return nlin+
                 "Nome Usuario: "+this.getNomeusuario()+nlin+
                 "Senha: "+this.getSenha();
     }
 
     @Override
     public void formatoSystemOut() {
-        System.out.println(nlin+"Nome Completo: "+super.getNomecompleto()+nlin+
-                "Idade: "+super.getIdade()+nlin+
+        System.out.println(nlin+
                 "Nome Usuario: "+this.getNomeusuario()+nlin+
                 "Senha: "+this.getSenha());
     }

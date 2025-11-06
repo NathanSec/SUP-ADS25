@@ -9,6 +9,9 @@ public abstract class Pessoa {
         this.setIdade(i);
     }
 
+    protected Pessoa() {
+    }
+
     public String getNomecompleto() {
         return nomecompleto;
     }

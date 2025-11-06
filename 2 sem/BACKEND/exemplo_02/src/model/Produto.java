@@ -27,13 +27,13 @@ public class Produto implements Imprimivel, Seguranca {
 
     @Override
     public String formatoString() {
-        return "Descricao: "+this.getDescricao()+nlin+
+        return nlin+"Descricao: "+this.getDescricao()+nlin+
                 "Quantidade: "+this.getQuantidade();
     }
 
     @Override
     public void formatoSystemOut() {
-        System.out.println("Descricao: "+this.getDescricao()+nlin+
+        System.out.println(nlin+"Descricao: "+this.getDescricao()+nlin+
                 "Quantidade: "+this.getQuantidade());
     }
 
