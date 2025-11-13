@@ -26,4 +26,9 @@ public class Tecnico extends Funcionario {
     public void getTipo() {
         
     }
+
+    @Override
+    public void exibir() {
+        
+    }
 }
